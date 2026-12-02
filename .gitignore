@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+*.db
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/trained/.gitkeep
+!models/pretrained/.gitkeep
+vector_store/*
+!vector_store/.gitkeep
